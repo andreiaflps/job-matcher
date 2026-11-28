@@ -1,0 +1,784 @@
+{
+  "id": "disc_lideranca",
+  "version": 2,
+  "language": "pt-BR",
+  "title": "Seu perfil de liderança",
+  "instructions": "Pense no seu comportamento habitual no trabalho. Em cada situação, escolha a alternativa mais próxima do que você normalmente faria.",
+  "scope": "Questionário autoral de autorreflexão inspirado no DISC, sem validação psicométrica. Não usar para seleção de pessoas ou cálculo da aderência à vaga.",
+  "scoring": {
+    "points_per_answer": 1,
+    "required_answers_per_question": 1,
+    "require_all_questions": true,
+    "formula": "Some 1 ponto à dimensão da alternativa selecionada em cada pergunta. A soma das quatro dimensões deve ser 24. Se usar percentuais, divida os pontos de cada dimensão por 24 e multiplique por 100. São proporções das respostas, não percentis.",
+    "tie_rule": "Mostre todas as dimensões empatadas na maior pontuação, sem desempate automático.",
+    "display_rule": "Durante a avaliação exiba apenas o texto das alternativas. Mostre as dimensões após a conclusão."
+  },
+  "dimensions": {
+    "D": {
+      "label": "Dominância",
+      "description": "Tendência a decidir, priorizar e agir com foco em resultados.",
+      "reflection": "Como você comunica decisões rápidas e abre espaço para contribuições?"
+    },
+    "I": {
+      "label": "Influência",
+      "description": "Tendência a mobilizar pessoas e construir adesão pela comunicação.",
+      "reflection": "Como você transforma o engajamento em compromissos claros?"
+    },
+    "S": {
+      "label": "Estabilidade",
+      "description": "Tendência a escutar, apoiar a equipe e favorecer a continuidade.",
+      "reflection": "Como você preserva o apoio à equipe quando precisa acelerar mudanças?"
+    },
+    "C": {
+      "label": "Conformidade",
+      "description": "Tendência a usar critérios, dados e padrões para orientar decisões.",
+      "reflection": "Como você decide quando as informações ainda são incompletas?"
+    }
+  },
+  "questions": [
+    {
+      "id": "L01",
+      "topic": "Mudança de prioridade",
+      "prompt": "Uma mudança de última hora afeta o plano da equipe. Qual é sua primeira reação?",
+      "options": [
+        {
+          "id": "L01-A",
+          "text": "Defino o que passa a ser prioridade e comunico a decisão.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L01-B",
+          "text": "Converso com a equipe sobre o que torna a mudança relevante.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L01-C",
+          "text": "Escuto quem será mais afetado e organizo apoio na transição.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L01-D",
+          "text": "Confiro o impacto nos prazos e nas dependências antes de ajustar o plano.",
+          "dimension": "C",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "topic": "Conflito",
+      "prompt": "Duas pessoas da equipe discordam sobre como executar uma entrega. Como você costuma intervir?",
+      "options": [
+        {
+          "id": "L02-A",
+          "text": "Comparo as propostas com critérios de custo, prazo e qualidade.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L02-B",
+          "text": "Escuto cada pessoa e ajudo as duas a construir um acordo de trabalho.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L02-C",
+          "text": "Conduzo uma conversa para encontrar pontos em comum e abrir espaço para novas ideias.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L02-D",
+          "text": "Defino o que precisa ser decidido e estabeleço um prazo para a decisão.",
+          "dimension": "D",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "topic": "Delegação",
+      "prompt": "Você precisa delegar uma entrega importante. Em que costuma concentrar a conversa inicial?",
+      "options": [
+        {
+          "id": "L03-A",
+          "text": "Na importância da entrega e em como a pessoa pode influenciar o resultado.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L03-B",
+          "text": "No resultado esperado, no prazo e na autonomia para decidir.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L03-C",
+          "text": "Nos critérios de aceite, nas dependências e nos pontos de verificação.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L03-D",
+          "text": "No que a pessoa precisa para assumir a tarefa com apoio.",
+          "dimension": "S",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "topic": "Feedback",
+      "prompt": "Uma pessoa da equipe fez uma entrega que precisa de ajustes. Como você inicia o feedback?",
+      "options": [
+        {
+          "id": "L04-A",
+          "text": "Pergunto como ela vivenciou a entrega e o que facilitaria os ajustes.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L04-B",
+          "text": "Mostro exemplos específicos e explico os critérios usados para avaliá-los.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L04-C",
+          "text": "Digo qual ajuste é prioritário e combino o próximo passo.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L04-D",
+          "text": "Abro uma conversa sobre como a pessoa pode usar seus pontos fortes na revisão.",
+          "dimension": "I",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "topic": "Início de projeto",
+      "prompt": "Você vai conduzir a primeira reunião de um projeto. Qual é seu foco inicial?",
+      "options": [
+        {
+          "id": "L05-A",
+          "text": "Sair com objetivo, responsáveis e primeiras decisões definidos.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L05-B",
+          "text": "Criar entusiasmo pela proposta e incentivar contribuições.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L05-C",
+          "text": "Conhecer as expectativas do grupo e combinar como vamos colaborar.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L05-D",
+          "text": "Validar premissas, restrições e informações que ainda faltam.",
+          "dimension": "C",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "topic": "Pressão de prazo",
+      "prompt": "Uma entrega importante está atrasada. Que ação você tende a tomar primeiro?",
+      "options": [
+        {
+          "id": "L06-A",
+          "text": "Identifico onde o atraso começou e reviso o caminho até a entrega.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L06-B",
+          "text": "Converso com a equipe para entender a sobrecarga e redistribuir o trabalho.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L06-C",
+          "text": "Mobilizo as áreas envolvidas para colaborar na recuperação do prazo.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L06-D",
+          "text": "Repriorizo as tarefas e realoco o esforço para o essencial.",
+          "dimension": "D",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "topic": "Comunicação com stakeholders",
+      "prompt": "Você precisa comunicar uma mudança de escopo a várias áreas. O que costuma destacar?",
+      "options": [
+        {
+          "id": "L07-A",
+          "text": "O motivo da mudança e os benefícios que podem mobilizar as áreas.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L07-B",
+          "text": "A decisão, o impacto esperado e as ações de cada área.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L07-C",
+          "text": "O que mudou, quais dados embasam a mudança e quais impactos precisam ser monitorados.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L07-D",
+          "text": "Como a mudança afeta as pessoas e que apoio estará disponível.",
+          "dimension": "S",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "topic": "Desenvolvimento de pessoas",
+      "prompt": "Uma pessoa quer assumir mais responsabilidade. Como você costuma apoiá-la?",
+      "options": [
+        {
+          "id": "L08-A",
+          "text": "Combino acompanhamento regular e aumento a responsabilidade aos poucos.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L08-B",
+          "text": "Defino competências a desenvolver e evidências para acompanhar a evolução.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L08-C",
+          "text": "Ofereço uma entrega com autonomia e um objetivo desafiador.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L08-D",
+          "text": "Crio uma oportunidade para ela apresentar ideias e ampliar sua rede de contatos.",
+          "dimension": "I",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "topic": "Melhoria de processo",
+      "prompt": "A equipe quer melhorar um processo recorrente. Como você costuma iniciar?",
+      "options": [
+        {
+          "id": "L09-A",
+          "text": "Escolho um gargalo prioritário e defino uma ação para testá-lo.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L09-B",
+          "text": "Promovo uma sessão para gerar ideias e envolver quem pode ajudar.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L09-C",
+          "text": "Escuto quem executa o processo e combino uma transição viável para o grupo.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L09-D",
+          "text": "Mapeio as etapas e analiso indicadores antes de propor uma mudança.",
+          "dimension": "C",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "topic": "Incidente",
+      "prompt": "Uma falha interrompe um serviço importante. Qual papel você assume primeiro?",
+      "options": [
+        {
+          "id": "L10-A",
+          "text": "Reúno evidências e delimito a extensão da falha para orientar a resposta.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L10-B",
+          "text": "Verifico quem precisa de apoio e ajudo a distribuir a pressão da resposta.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L10-C",
+          "text": "Conecto as áreas envolvidas e coordeno a comunicação entre elas.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L10-D",
+          "text": "Organizo a resposta imediata e distribuo responsabilidades.",
+          "dimension": "D",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "topic": "Reunião de decisão",
+      "prompt": "A reunião termina em breve e ainda há opções em aberto. O que você tende a fazer?",
+      "options": [
+        {
+          "id": "L11-A",
+          "text": "Peço contribuições rápidas para combinar o melhor das propostas discutidas.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L11-B",
+          "text": "Escolho a opção mais alinhada ao objetivo e encaminho a execução.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L11-C",
+          "text": "Explicito as lacunas de informação e proponho critérios para decidir.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L11-D",
+          "text": "Busco um acordo que considere as principais preocupações da equipe.",
+          "dimension": "S",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "topic": "Nova pessoa na equipe",
+      "prompt": "Uma pessoa nova entra na sua equipe. O que você prioriza na primeira semana?",
+      "options": [
+        {
+          "id": "L12-A",
+          "text": "Designo uma pessoa de referência e combino momentos de acompanhamento.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L12-B",
+          "text": "Apresento fluxos, ferramentas e materiais de referência para orientar o trabalho.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L12-C",
+          "text": "Combino uma primeira entrega com objetivo e autonomia definidos.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L12-D",
+          "text": "Apresento pessoas-chave e crio oportunidades para ela participar das conversas.",
+          "dimension": "I",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L13",
+      "topic": "Reconhecimento",
+      "prompt": "A equipe encerrou uma entrega difícil. Como você costuma reconhecer o trabalho?",
+      "options": [
+        {
+          "id": "L13-A",
+          "text": "Destaco o resultado alcançado e as decisões que fizeram diferença.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L13-B",
+          "text": "Compartilho a conquista com outras áreas e dou visibilidade às contribuições.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L13-C",
+          "text": "Reconheço a colaboração e agradeço pessoalmente a quem apoiou o grupo.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L13-D",
+          "text": "Registro práticas que contribuíram para a qualidade e podem ser repetidas.",
+          "dimension": "C",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L14",
+      "topic": "Resistência à mudança",
+      "prompt": "Parte da equipe tem reservas sobre uma nova ferramenta. Qual é seu primeiro movimento?",
+      "options": [
+        {
+          "id": "L14-A",
+          "text": "Comparo as ferramentas com base em requisitos e resultados de um teste.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L14-B",
+          "text": "Escuto as preocupações e combino apoio prático durante a transição.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L14-C",
+          "text": "Demonstro ganhos possíveis e convido pessoas interessadas a testar a ferramenta.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L14-D",
+          "text": "Defino onde a adoção precisa começar e estabeleço um objetivo para o piloto.",
+          "dimension": "D",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L15",
+      "topic": "Distribuição de capacidade",
+      "prompt": "Duas áreas solicitam entregas urgentes, mas a equipe só consegue assumir uma. Como você conduz a situação?",
+      "options": [
+        {
+          "id": "L15-A",
+          "text": "Reúno as áreas para negociar alternativas e mobilizar apoio onde houver flexibilidade.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L15-B",
+          "text": "Priorizo a entrega de maior impacto e comunico a decisão às áreas.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L15-C",
+          "text": "Comparo urgência, impacto e dependências para fundamentar a priorização.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L15-D",
+          "text": "Converso com a equipe sobre sua capacidade e busco um acordo de prazo sustentável.",
+          "dimension": "S",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L16",
+      "topic": "Retrospectiva",
+      "prompt": "Depois de um ciclo difícil, que tipo de discussão você costuma puxar na retrospectiva?",
+      "options": [
+        {
+          "id": "L16-A",
+          "text": "Como o ciclo afetou a equipe e que apoio precisamos combinar?",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L16-B",
+          "text": "O que os dados e eventos do ciclo mostram sobre as causas dos problemas?",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L16-C",
+          "text": "Qual ação devemos priorizar no próximo ciclo e quem vai liderá-la?",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L16-D",
+          "text": "Que ideias podemos experimentar e quem quer ajudar a colocá-las em prática?",
+          "dimension": "I",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L17",
+      "topic": "Decisão com informação incompleta",
+      "prompt": "Você precisa definir um caminho antes de ter todas as informações. O que costuma fazer?",
+      "options": [
+        {
+          "id": "L17-A",
+          "text": "Escolho um caminho reversível e defino quando revisar a decisão.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L17-B",
+          "text": "Convido pessoas de áreas diferentes a propor caminhos que ainda não discutimos.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L17-C",
+          "text": "Alinho uma opção provisória com quem vai executá-la e combino apoio na transição.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L17-D",
+          "text": "Identifico quais informações podem mudar a decisão e verifico essas primeiro.",
+          "dimension": "C",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L18",
+      "topic": "Autonomia da equipe",
+      "prompt": "A equipe pede mais autonomia para resolver demandas do dia a dia. Como você responde?",
+      "options": [
+        {
+          "id": "L18-A",
+          "text": "Documento critérios e limites para orientar decisões semelhantes.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L18-B",
+          "text": "Combino uma transição gradual e acompanho quem precisar de apoio para decidir.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L18-C",
+          "text": "Peço que a equipe proponha formas de exercer essa autonomia e compartilhe o que aprender.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L18-D",
+          "text": "Defino quais decisões a equipe já pode assumir e em que casos deve me acionar.",
+          "dimension": "D",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L19",
+      "topic": "Negociação de escopo",
+      "prompt": "Um cliente pede uma funcionalidade extra perto da entrega. Como você conduz a conversa?",
+      "options": [
+        {
+          "id": "L19-A",
+          "text": "Exploro com o cliente outras formas de atender à necessidade e criar adesão à proposta.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L19-B",
+          "text": "Apresento o que cabe no prazo e proponho uma troca de prioridade.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L19-C",
+          "text": "Estimo impactos em prazo, esforço e dependências antes de formalizar uma opção.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L19-D",
+          "text": "Escuto a necessidade do cliente e alinho com a equipe uma transição que ela possa sustentar.",
+          "dimension": "S",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L20",
+      "topic": "Baixa participação",
+      "prompt": "Nas reuniões, as mesmas pessoas costumam falar e outras quase não participam. O que você faz primeiro?",
+      "options": [
+        {
+          "id": "L20-A",
+          "text": "Converso individualmente para entender o que deixaria cada pessoa mais à vontade para participar.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L20-B",
+          "text": "Observo em quais temas e formatos há menos participação para ajustar a condução.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L20-C",
+          "text": "Defino uma rodada curta de contribuições antes das decisões.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L20-D",
+          "text": "Uso uma dinâmica para estimular ideias e dar visibilidade a outras contribuições.",
+          "dimension": "I",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L21",
+      "topic": "Erro próprio",
+      "prompt": "Uma decisão sua causou retrabalho para a equipe. Como você costuma tratar a situação?",
+      "options": [
+        {
+          "id": "L21-A",
+          "text": "Assumo a decisão e combino a ação prioritária para corrigir o impacto.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L21-B",
+          "text": "Compartilho o aprendizado e convido a equipe a propor como lidar com situações semelhantes.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L21-C",
+          "text": "Escuto como o retrabalho afetou a equipe e ofereço apoio para reorganizar as atividades.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L21-D",
+          "text": "Reconstituo os fatos e reviso os critérios que usei para decidir.",
+          "dimension": "C",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L22",
+      "topic": "Articulação entre áreas",
+      "prompt": "Uma entrega depende de outra área sobre a qual você não tem autoridade direta. Como você busca apoio?",
+      "options": [
+        {
+          "id": "L22-A",
+          "text": "Apresento a dependência, os requisitos e os critérios para concluir a contribuição.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L22-B",
+          "text": "Entendo a carga da outra área e combino uma forma de colaboração viável para ambos.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L22-C",
+          "text": "Mostro o benefício para as duas áreas e busco alguém que ajude a mobilizar o grupo.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L22-D",
+          "text": "Faço um pedido objetivo, com prazo e impacto claros para a entrega.",
+          "dimension": "D",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L23",
+      "topic": "Sobrecarga recorrente",
+      "prompt": "Nas últimas semanas, a equipe precisou estender o expediente várias vezes. O que você faz primeiro?",
+      "options": [
+        {
+          "id": "L23-A",
+          "text": "Mobilizo as áreas envolvidas para renegociar expectativas e conseguir colaboração.",
+          "dimension": "I",
+          "points": 1
+        },
+        {
+          "id": "L23-B",
+          "text": "Reduzo o trabalho em andamento e protejo as prioridades do ciclo.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L23-C",
+          "text": "Analiso volume de demanda, capacidade e causas dos picos antes de ajustar o planejamento.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L23-D",
+          "text": "Escuto a equipe e ajusto a distribuição do trabalho conforme as necessidades das pessoas.",
+          "dimension": "S",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "L24",
+      "topic": "Apresentação de resultados",
+      "prompt": "Você vai apresentar o fechamento de um projeto à diretoria. O que tende a enfatizar?",
+      "options": [
+        {
+          "id": "L24-A",
+          "text": "Como a colaboração entre as equipes sustentou a entrega e o que elas precisam a seguir.",
+          "dimension": "S",
+          "points": 1
+        },
+        {
+          "id": "L24-B",
+          "text": "Os indicadores, suas fontes e os desvios observados em relação ao plano.",
+          "dimension": "C",
+          "points": 1
+        },
+        {
+          "id": "L24-C",
+          "text": "Os objetivos alcançados e as decisões que precisam ser tomadas a seguir.",
+          "dimension": "D",
+          "points": 1
+        },
+        {
+          "id": "L24-D",
+          "text": "Uma narrativa que conecte as conquistas ao valor gerado e engaje a audiência.",
+          "dimension": "I",
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

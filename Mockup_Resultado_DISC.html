@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Matcher | Resultado DISC</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#edeaf6;color:#211b36;font:16px/1.55 system-ui,sans-serif;padding:clamp(12px,4vw,56px)}
+main{max-width:980px;margin:auto;background:#faf9fd;border:1px solid #ddd6ec;border-radius:26px;overflow:hidden;box-shadow:0 24px 80px #30225b1c}
+header,footer{padding:18px clamp(20px,4vw,40px);background:#fff}
+header{border-bottom:1px solid #ebe5f4;font-weight:750}
+header span{color:#6739bf}
+article{padding:clamp(20px,4vw,40px)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;letter-spacing:-.04em;margin-bottom:24px}
+h2{font-size:23px;line-height:1.25;margin-bottom:12px}
+h3{font-size:16px}
+.hero{background:linear-gradient(120deg,#2a174d,#4c2985);color:white;border-radius:20px;padding:clamp(20px,4vw,34px);display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;margin-bottom:18px}
+.hero small{color:#eadcff;font-weight:650}
+.hero h2{font-size:clamp(26px,4vw,38px);margin:4px 0 8px;letter-spacing:-.04em}
+.hero p{color:#f3eaff;max-width:47ch}
+.score{font-size:clamp(38px,6vw,60px);font-weight:800;line-height:1;letter-spacing:-.06em;text-align:right}
+.score small{display:block;font-size:13px;letter-spacing:0;margin-top:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid #e8e1f2;border-radius:18px;padding:22px}
+.row{display:grid;grid-template-columns:1fr auto;gap:5px 12px;margin-top:12px;font-size:14px}
+.track{grid-column:1/-1;background:#efebf6;height:7px;border-radius:8px;overflow:hidden}
+.track span{display:block;height:100%;width:var(--width);background:#8b68c8;border-radius:8px}
+.row:first-of-type .track span{background:#6739bf}
+.muted,details{color:#575069;font-size:14px}
+.card .muted{margin-top:12px}
+.tip{border-left:3px solid #b593ee;padding-left:12px;margin-top:15px}
+.tip p{color:#575069;font-size:14px}
+details{margin-top:16px}
+summary{cursor:pointer;color:#593299;font-weight:700}
+details p{margin:9px 0}
+footer{border-top:1px solid #ebe5f4;display:flex;justify-content:space-between;align-items:center;gap:18px}
+button{font:inherit;font-weight:700;color:#552b99;background:#fff;border:1px solid #cbb8e7;padding:9px 13px;border-radius:10px;cursor:pointer;flex:none}
+button:focus-visible,summary:focus-visible{outline:3px solid #8857cf;outline-offset:3px}
+@media(max-width:660px){.grid{grid-template-columns:1fr}footer{align-items:start;flex-direction:column}}
+</style>
+<main>
+<header>Job Matcher <span>· Perfil de liderança</span></header>
+<article>
+<h1>Resultado da avaliação DISC</h1>
+<section class="hero" aria-labelledby="perfil">
+<div><small>Dimensão mais frequente</small><h2 id="perfil">Dominância</h2><p>Tendência a decidir com rapidez, assumir a iniciativa e manter o foco nas entregas.</p></div>
+<div class="score">50%<small>5 de 10 respostas</small></div>
+</section>
+<div class="grid">
+<section class="card" aria-labelledby="distribuicao">
+<h2 id="distribuicao">Distribuição das respostas</h2>
+<div class="row"><strong>Dominância</strong><span>5 · 50%</span><div class="track" aria-hidden="true"><span style="--width:50%"></span></div></div>
+<div class="row"><strong>Influência</strong><span>1 · 10%</span><div class="track" aria-hidden="true"><span style="--width:10%"></span></div></div>
+<div class="row"><strong>Estabilidade</strong><span>2 · 20%</span><div class="track" aria-hidden="true"><span style="--width:20%"></span></div></div>
+<div class="row"><strong>Conformidade</strong><span>2 · 20%</span><div class="track" aria-hidden="true"><span style="--width:20%"></span></div></div>
+<p class="muted">Percentuais calculados sobre as 10 respostas.</p>
+<details><summary>Ver perguntas para reflexão</summary>
+<p><strong>Dominância.</strong> Como você comunica decisões rápidas e abre espaço para contribuições?</p>
+<p><strong>Influência.</strong> Como você transforma o engajamento em compromissos claros?</p>
+<p><strong>Estabilidade.</strong> Como você preserva o apoio à equipe quando precisa acelerar mudanças?</p>
+<p><strong>Conformidade.</strong> Como você decide quando as informações ainda são incompletas?</p>
+</details>
+</section>
+<section class="card" aria-labelledby="pratica">
+<h2 id="pratica">Na prática</h2>
+<div class="tip"><h3>Seu ritmo</h3><p>Você tende a agir com urgência e prefere autonomia.</p></div>
+<div class="tip"><h3>Ponto de atenção</h3><p>Sob pressão, você pode centralizar tarefas ou acelerar além do ritmo da equipe.</p></div>
+<div class="tip"><h3>Experimente na próxima reunião</h3><p>Peça a opinião da equipe antes de fechar a decisão. Combine quem assume cada tarefa e quando vocês vão revisar o andamento.</p></div>
+</section>
+</div>
+</article>
+<footer><p class="muted">Questionário autoral de autorreflexão inspirado no DISC, sem validação psicométrica. Uso voltado à reflexão pessoal. O resultado fica fora da seleção de pessoas e do cálculo de aderência à vaga.</p><button type="button" id="refazer">Refazer avaliação</button></footer>
+<p class="muted" id="feedback" role="status" hidden style="padding:0 20px 14px"></p>
+</main>
+<script>
+document.querySelector('#refazer').addEventListener('click', () => {
+  const feedback = document.querySelector('#feedback');
+  feedback.hidden = false;
+  feedback.textContent = 'No Job Matcher, esta ação abre o questionário novamente.';
+});
+</script>
+</html>

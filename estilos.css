@@ -1,0 +1,248 @@
+[data-testid="stMainBlockContainer"] {
+    max-width: 1120px;
+    padding: 0 24px 32px;
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.workflow-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: #fff;
+    box-shadow: 0 0 0 100vmax #fff;
+    clip-path: inset(0 -100vmax -1px);
+    border-bottom: 1px solid #e3e7f0;
+    color: #1f2a44;
+    font-family: system-ui, sans-serif;
+    padding: 16px 0;
+}
+
+.workflow-header strong { font-size: 1.1rem; }
+.workflow-header .steps,
+.workflow-header .steps li {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.workflow-header .steps { list-style: none; margin: 0; padding: 0; }
+.workflow-header .steps button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border: 0;
+    border-radius: 99px;
+    background: transparent;
+    color: #626d87;
+    font: 600 .9rem system-ui, sans-serif;
+}
+.workflow-header button[aria-current="step"] { background: #3343b8; color: #fff; }
+.workflow-header .step-number {
+    display: grid;
+    place-content: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #eef1fb;
+    font-size: .75rem;
+}
+.workflow-header button[aria-current="step"] .step-number { background: #ffffff33; }
+.workflow-header .step-divider { color: #626d87; }
+.st-key-entrada_v2 { padding: 24px 0; }
+.entrada-card,
+.st-key-formulario_v2 {
+    background: #fff;
+    border: 1px solid #e3e7f0;
+    border-radius: 16px;
+    padding: 24px;
+}
+.entrada-card, .entrada-titulo { font-family: system-ui, sans-serif; }
+.entrada-card h1 { font-size: 1.55rem; line-height: 1.25; padding: 8px 0; }
+.entrada-card p { color: #626d87; margin: 0; }
+.entrada-card .entrada-eyebrow { color: #3343b8; font-weight: 700; font-size: .9rem; }
+.entrada-titulo { font-size: 1.5rem; padding: 0; }
+.st-key-disc_lideranca_cartao {
+    border: 1px solid #d9def7;
+    border-radius: 16px;
+    background: #f7f8ff;
+    padding: 24px;
+}
+.st-key-disc_lideranca_cartao h2 {
+    font-size: 1.25rem;
+    padding: 10px 0 6px;
+}
+.st-key-disc_lideranca_cartao p { color: #4b5b7e; }
+.st-key-disc_lideranca_iniciar button,
+.st-key-disc_lideranca_iniciar button:disabled {
+    background: #3343b8;
+    border-color: #3343b8;
+    color: #fafaff;
+    opacity: 1;
+}
+.st-key-disc_lideranca_iniciar button:disabled {
+    background: #48548f;
+    border-color: #48548f;
+}
+.st-key-disc_lideranca_iniciar button p { color: inherit; }
+.st-key-disc_lideranca_opcoes .stRadio [data-testid="stRadioOption"] div:has(> div:only-child:empty),
+.st-key-disc_lideranca_opcoes .stRadio .ex50key4 {
+    border: 2px solid #525861;
+    background-color: #fff;
+}
+.st-key-disc_lideranca_opcoes .stRadio [data-testid="stRadioOption"]:is([data-selected], :has(input:checked)) div:has(> div:only-child:empty),
+.st-key-disc_lideranca_opcoes .stRadio label:is([data-selected], :has(input:checked)) .ex50key4 {
+    border-color: #525861;
+    background-color: #525861;
+}
+.disc-lideranca-icone {
+    display: inline-grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: #e8ebff;
+    color: #3343b8;
+    font-size: 1.5rem;
+}
+.st-key-formulario_v2 [data-testid="stForm"] { padding: 0; }
+.st-key-formulario_v2_oculto { display: none; }
+
+@media (max-width: 900px) {
+    .workflow-header .step-label { display: none; }
+    .st-key-entrada_v2 [data-testid="stHorizontalBlock"] { flex-direction: column; }
+    .st-key-entrada_v2 [data-testid="stColumn"] { width: 100%; flex: auto; }
+}
+
+.job-matcher-footer {
+    border-top: 1px solid #e3e7f0;
+    color: #626d87;
+    font-size: .875rem;
+    padding-top: 16px;
+}
+
+[data-testid="stSidebarCollapsedControl"] button,
+[data-testid="stMainMenu"] button {
+    color: #3343b8;
+    background: #f4f6fb;
+}
+
+.secao {
+    padding: 1.2rem 1.5rem;
+    border-radius: 16px;
+    background: #e9efff;
+    border: 1px solid #cbd9ff;
+}
+
+.secao .etiqueta,
+.destaque-laranja strong {
+    color: #30468d;
+    font-weight: 700;
+}
+
+@media (max-width: 560px) {
+    [data-testid="stMainBlockContainer"] { padding-inline: 16px; }
+    .workflow-header { padding-inline: 34px; }
+    .workflow-header .steps button { padding-inline: 6px; }
+}
+
+.st-key-disc_resultado {
+    max-width: 980px;
+    margin-inline: auto;
+    background: #faf9fd;
+    color: #211b36;
+    border: 1px solid #ddd6ec;
+    border-radius: 26px;
+    overflow: hidden;
+    box-shadow: 0 24px 80px #30225b1c;
+    gap: 0;
+    font: 16px/1.55 system-ui, sans-serif;
+}
+.disc-result-header,
+.st-key-disc_resultado_rodape {
+    padding: 18px clamp(20px, 4vw, 40px);
+    background: #fff;
+}
+.disc-result-header { border-bottom: 1px solid #ebe5f4; font-weight: 750; }
+.disc-result-header span { color: #6739bf; }
+.disc-result-body { padding: clamp(20px, 4vw, 40px); }
+.disc-result-body h1,
+.disc-result-body h2,
+.disc-result-body h3,
+.disc-result-body p {
+    margin: 0;
+    padding: 0;
+    color: inherit;
+    font-family: inherit;
+}
+.disc-result-body h1 {
+    font-size: clamp(28px, 5vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+    margin-bottom: 24px;
+}
+.st-key-painel_disc_diagnostico .st-key-disc_resultado {
+    max-width: none;
+    width: 100%;
+}
+[data-job-matcher-page]:not([data-job-matcher-page="0"]) .st-key-painel_disc_diagnostico:has(.st-key-disc_resultado) {
+    display: none;
+}
+.st-key-painel_disc_diagnostico { scroll-margin-top: 20px; }
+.st-key-painel_disc_diagnostico .disc-result-body h1 {
+    font-size: clamp(24px, 3.5vw, 32px);
+}
+.disc-result-body h2 { font-size: 23px; line-height: 1.25; margin-bottom: 12px; }
+.disc-result-body h3 { font-size: 16px; line-height: 1.4; }
+.disc-hero {
+    background: linear-gradient(120deg, #2a174d, #4c2985);
+    color: white;
+    border-radius: 20px;
+    padding: clamp(20px, 4vw, 34px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 18px;
+}
+.disc-hero small { color: #eadcff; font-weight: 650; }
+.disc-hero h2 { font-size: clamp(26px, 4vw, 38px); margin: 4px 0 8px; letter-spacing: -.04em; }
+.disc-hero p { color: #f3eaff; max-width: 47ch; }
+.disc-score { font-size: clamp(38px, 6vw, 60px); font-weight: 800; line-height: 1; letter-spacing: -.06em; text-align: right; }
+.disc-score small { display: block; font-size: 13px; letter-spacing: 0; margin-top: 8px; }
+.disc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
+.disc-card { background: #fff; border: 1px solid #e8e1f2; border-radius: 18px; padding: 22px; }
+.disc-row { display: grid; grid-template-columns: 1fr auto; gap: 5px 12px; margin-top: 12px; font-size: 14px; }
+.disc-track { grid-column: 1/-1; background: #efebf6; height: 7px; border-radius: 8px; overflow: hidden; }
+.disc-track span { display: block; height: 100%; background: #8b68c8; border-radius: 8px; }
+.disc-row:first-of-type .disc-track span { background: #6739bf; }
+.disc-muted, .disc-card details, .disc-tip p { color: #575069; font-size: 14px; }
+.disc-card .disc-muted { margin-top: 12px; }
+.disc-tip { border-left: 3px solid #b593ee; padding-left: 12px; margin: 15px 0; }
+.disc-card details { margin-top: 16px; }
+.disc-card details p { margin: 9px 0; }
+.disc-card summary { cursor: pointer; color: #593299; font-weight: 700; }
+.st-key-disc_resultado_rodape { border-top: 1px solid #ebe5f4; }
+.st-key-disc_resultado_rodape .disc-muted { margin: 0; }
+.st-key-disc_resultado_rodape button {
+    color: #552b99;
+    background: #fff;
+    border: 1px solid #cbb8e7;
+    padding: 9px 13px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+.disc-card summary:focus-visible, .st-key-disc_resultado_rodape button:focus-visible {
+    outline: 3px solid #8857cf;
+    outline-offset: 3px;
+}
+@media (max-width: 660px) {
+    .disc-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 420px) {
+    .disc-hero { grid-template-columns: 1fr; }
+    .disc-score { text-align: left; }
+}

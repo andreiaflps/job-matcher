@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+backgroundColor = "#f4f6fb"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1f2a44"
+primaryColor = "#3343b8"
+borderColor = "#e3e7f0"
+showWidgetBorder = true
+baseRadius = "9px"
+
+[client]
+toolbarMode = "minimal"
